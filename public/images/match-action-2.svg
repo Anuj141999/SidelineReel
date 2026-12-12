@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081730"/>
+      <stop offset="55%" stop-color="#113825"/>
+      <stop offset="100%" stop-color="#071E14"/>
+    </linearGradient>
+    <radialGradient id="spot2" cx="0.35" cy="0.35" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07142B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg2)"/>
+  <rect width="800" height="420" fill="url(#spot2)"/>
+
+  <!-- Touchline & Pitch Markings -->
+  <line x1="0" y1="310" x2="800" y2="230" stroke="white" stroke-opacity="0.45" stroke-width="3"/>
+  <line x1="120" y1="190" x2="800" y2="190" stroke="white" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- Dribble & Cross Curve -->
+  <path d="M220 280 C340 245, 430 265, 585 188" stroke="#38BDF8" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+  <circle cx="588" cy="187" r="10" fill="white" stroke="#0B1F3A" stroke-width="2.5"/>
+
+  <!-- Winger Silhouette (#7 Navy Kit) -->
+  <g transform="translate(185, 165)">
+    <circle cx="28" cy="18" r="12" fill="#E2E8F0"/>
+    <path d="M16 33 L42 33 L48 78 L12 78 Z" fill="#0B1F3A" stroke="white" stroke-width="2"/>
+    <text x="30" y="61" text-anchor="middle" fill="#38BDF8" font-family="sans-serif" font-size="14" font-weight="800">7</text>
+    <path d="M20 78 L6 116" stroke="#F8FAFC" stroke-width="8.5" stroke-linecap="round"/>
+    <path d="M38 78 L58 112" stroke="#F8FAFC" stroke-width="8.5" stroke-linecap="round"/>
+  </g>
+</svg>

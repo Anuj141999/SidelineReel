@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="av3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="32" fill="url(#av3)"/>
+  <circle cx="80" cy="58" r="24" fill="#E2E8F0"/>
+  <path d="M55 54 C56 35, 104 35, 105 54 C100 45, 60 45, 55 54 Z" fill="#0F172A"/>
+  <!-- Navy & White Kit Shoulders -->
+  <path d="M28 160 C28 118, 50 100, 80 100 C110 100, 132 118, 132 160 Z" fill="#07142B" stroke="#22C55E" stroke-width="2.5"/>
+  <path d="M64 102 L80 118 L96 102" stroke="white" stroke-width="3" fill="none"/>
+  <text x="80" y="144" text-anchor="middle" fill="#22C55E" font-family="sans-serif" font-size="22" font-weight="800">#4</text>
+</svg>

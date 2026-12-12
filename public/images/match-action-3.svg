@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07142B"/>
+      <stop offset="55%" stop-color="#133827"/>
+      <stop offset="100%" stop-color="#081C15"/>
+    </linearGradient>
+    <radialGradient id="spot3" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07142B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg3)"/>
+  <rect width="800" height="420" fill="url(#spot3)"/>
+
+  <!-- Center Circle Markings -->
+  <line x1="400" y1="140" x2="400" y2="420" stroke="white" stroke-opacity="0.3" stroke-width="2.5"/>
+  <ellipse cx="400" cy="285" rx="140" ry="52" stroke="white" stroke-opacity="0.3" stroke-width="2.5"/>
+
+  <!-- Line-Breaking Pass Vector -->
+  <path d="M325 278 L560 198" stroke="#22C55E" stroke-width="4" stroke-dasharray="10 7" stroke-linecap="round"/>
+  <circle cx="564" cy="197" r="10" fill="white" stroke="#0B1F3A" stroke-width="2.5"/>
+
+  <!-- Midfielder Silhouette (#4 Navy Kit) -->
+  <g transform="translate(275, 170)">
+    <circle cx="28" cy="18" r="12" fill="#E2E8F0"/>
+    <path d="M16 33 L42 33 L46 78 L12 78 Z" fill="#0B1F3A" stroke="white" stroke-width="2"/>
+    <text x="29" y="61" text-anchor="middle" fill="#22C55E" font-family="sans-serif" font-size="14" font-weight="800">4</text>
+    <path d="M20 78 L12 115" stroke="#F8FAFC" stroke-width="8.5" stroke-linecap="round"/>
+    <path d="M38 78 L52 112" stroke="#F8FAFC" stroke-width="8.5" stroke-linecap="round"/>
+  </g>
+</svg>
